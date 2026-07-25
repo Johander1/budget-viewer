@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="Presupuesto">
+  <defs>
+    <linearGradient id="bg" x1="512" y1="0" x2="512" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#1D4ED8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- App-icon squircle -->
+  <rect width="1024" height="1024" rx="228" fill="url(#bg)"/>
+
+  <!-- Wallet / ledger (slight tilt for friendliness) -->
+  <g transform="rotate(-8 512 512)">
+    <!-- Soft back panel -->
+    <rect x="268" y="288" width="488" height="448" rx="88" fill="#DBEAFE"/>
+    <!-- Front panel -->
+    <rect x="268" y="332" width="488" height="404" rx="88" fill="#FFFFFF"/>
+    <!-- Top flap -->
+    <path
+      d="M268 420 V386 C268 347 300 332 340 332 H684 C724 332 756 347 756 386 V420 Z"
+      fill="#EFF6FF"
+    />
+    <!-- Clasp -->
+    <circle cx="512" cy="420" r="28" fill="#93C5FD"/>
+    <circle cx="512" cy="420" r="14" fill="#FFFFFF"/>
+
+    <!-- Organized budget lines -->
+    <rect x="348" y="500" width="280" height="36" rx="18" fill="#2563EB"/>
+    <rect x="348" y="568" width="220" height="36" rx="18" fill="#3B82F6" opacity="0.85"/>
+    <rect x="348" y="636" width="160" height="36" rx="18" fill="#60A5FA" opacity="0.9"/>
+  </g>
+
+  <!-- Balanced / complete badge -->
+  <circle cx="734" cy="704" r="118" fill="#93C5FD"/>
+  <circle cx="734" cy="704" r="96" fill="#60A5FA"/>
+  <path
+    d="M678 704 L716 742 L798 652"
+    fill="none"
+    stroke="#FFFFFF"
+    stroke-width="52"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>
