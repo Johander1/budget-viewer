@@ -6,7 +6,7 @@
       name="viewport"
       content="width=device-width, initial-scale=1, viewport-fit=cover"
     />
-    <meta name="theme-color" content="#007aff" />
+    <meta name="theme-color" content="#0071e3" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <meta name="apple-mobile-web-app-title" content="Presupuesto" />
@@ -15,8 +15,27 @@
     <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
     <link rel="icon" type="image/svg+xml" href="./icons/icon.svg" />
     <title>Presupuesto · Saldos</title>
-    <script type="module" crossorigin src="./assets/index-BvPGgZkl.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-Coifyv6z.css">
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('summaryViewer.theme') || 'light';
+          var resolved = stored;
+          if (stored === 'system') {
+            resolved = window.matchMedia('(prefers-color-scheme: dark)').matches
+              ? 'dark'
+              : 'light';
+          }
+          if (resolved !== 'light' && resolved !== 'dark' && resolved !== 'coffee') {
+            resolved = 'light';
+          }
+          document.documentElement.setAttribute('data-theme', resolved);
+          document.documentElement.style.colorScheme =
+            resolved === 'dark' ? 'dark' : 'light';
+        } catch (_) {}
+      })();
+    </script>
+    <script type="module" crossorigin src="./assets/index-DmXrKMAW.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-aTencuRv.css">
   </head>
   <body>
     <div id="app"></div>
