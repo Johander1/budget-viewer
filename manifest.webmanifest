@@ -1,10 +1,10 @@
 {
-  "name": "Saldos",
-  "short_name": "Saldos",
-  "description": "Visor de saldos del presupuesto (solo lectura)",
+  "name": "Presupuesto · Saldos",
+  "short_name": "Presupuesto",
+  "description": "Bolsillos y cuentas de Johander (solo lectura)",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#f5f5f7",
+  "background_color": "#eef0f4",
   "theme_color": "#007aff",
   "orientation": "portrait-primary",
   "icons": [
